@@ -15,4 +15,4 @@ permissions:
 
 jobs:
   lint:
-    uses: KC-2001MS/KC-2001MS/.github/workflows/swift-format-lint.yml@claude/swift-ci-shared
+    uses: KC-2001MS/.github/.github/workflows/swift-format-lint.yml@claude/shared-workflows
