@@ -16,4 +16,4 @@ permissions:
 
 jobs:
   build:
-    uses: KC-2001MS/.github/.github/workflows/swift-package-build.yml@claude/shared-workflows
+    uses: KC-2001MS/.github/.github/workflows/swift-package-build.yml@main

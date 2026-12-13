@@ -19,6 +19,6 @@ permissions:
 
 jobs:
   docc:
-    uses: KC-2001MS/.github/.github/workflows/swift-docc.yml@claude/shared-workflows
+    uses: KC-2001MS/.github/.github/workflows/swift-docc.yml@main
     with:
       targets: SwiftStorage
